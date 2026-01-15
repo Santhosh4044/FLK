@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Management App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛒 Product Management App</h1>
+
+<input type="text" id="searchInput" placeholder="Search products...">
+
+<div id="loading">Loading...</div>
+<div id="error"></div>
+
+<form id="productForm">
+  <input type="hidden" id="productId">
+  <input type="text" id="title" placeholder="Title" required>
+  <input type="number" id="price" placeholder="Price" required>
+  <input type="text" id="category" placeholder="Category" required>
+  <input type="text" id="image" placeholder="Image URL" required>
+  <textarea id="description" placeholder="Description" required></textarea>
+  <button type="submit">Save Product</button>
+</form>
+
+<div id="productList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

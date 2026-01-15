@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+form {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+form input, textarea, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+#productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.product {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+button {
+  cursor: pointer;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+.edit {
+  background: orange;
+  color: white;
+}
+
+#loading {
+  text-align: center;
+  font-weight: bold;
+}
+
+#error {
+  color: red;
+  text-align: center;
+}
